@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Sheet — A Photography Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sprocket">
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<header>
+  <span class="eyebrow">Roll 01 · Est. 2026</span>
+  <h1>Contact Sheet<br><em>a field journal</em></h1>
+  <p class="sub">Frames pulled from four rolls shot across coastlines, mountain ridges, city blocks, and the animals that outran the shutter. Filter by roll, click a frame to view it full size.</p>
+</header>
+
+<nav class="filters" id="filters">
+  <button class="filter-btn active" data-filter="all">All Frames</button>
+  <button class="filter-btn" data-filter="landscape">Landscape</button>
+  <button class="filter-btn" data-filter="urban">Urban</button>
+  <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+  <button class="filter-btn" data-filter="portrait">Portrait</button>
+</nav>
+
+<main class="gallery" id="gallery"></main>
+
+<footer>Contact Sheet — click any frame · arrow keys to navigate · esc to close</footer>
+
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose">&#10005;</button>
+  <button class="lb-prev" id="lbPrev">&#8249;</button>
+  <div class="lb-frame">
+    <img id="lbImg" src="" alt="">
+    <div class="lb-meta">
+      <div class="cap-num" id="lbNum"></div>
+      <div class="cap-title" id="lbTitle"></div>
+    </div>
+  </div>
+  <button class="lb-next" id="lbNext">&#8250;</button>
+  <div class="lb-count" id="lbCount"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
